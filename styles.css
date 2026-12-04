@@ -1,3 +1,5 @@
+
+/* Tokens */
 :root {
 --color-page: #ede8d0;
 --color-surface: #fbf9f0;
@@ -38,4 +40,110 @@ background-color: var(--color-page);
 border: var(--border-width) solid var(--color-border);
 border-radius: var(--radius);
 padding: var(--space-2)
+}
+/*reset*/
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+body, h1, h2, h3, p{
+    margin:0;
+}
+input, button, select {
+    font: inherit;
+}
+body {
+    background-color: var(--color-page);
+    color:var(--color-text);
+    font-family:var(--font-body);
+    line-height: var(--line-height);
+}
+h1, h2, h3 {
+    font-family: var(--font-heading);
+}
+h1{
+    font-size:var(--text-h1);
+}
+h2{
+    font-size:var(--text-h2);
+}
+h3{
+    font-size:var(--text-h3);
+}
+p,li{
+max-width:var(--measure);
+}
+small{
+    font-size:var(--text-s);
+    color:var(--color-muted);
+}
+code{
+    overflow-wrap:break-word;
+}
+a{
+    color: var(--color-link);
+}
+a:hover{
+    text-decoration-thickness: var(--focus-width);
+}
+:focus-visible {
+    outline: var(--focus-width) var(--color-focus);
+    outline-offset: var(--focus-width);;
+}
+.container{
+    max-width:var(--page-lg);
+    margin: 0;
+    padding: var(--space-2);
+}
+.specimen{
+    margin-bottom: var(--space-3);
+
+}h2, h3, p, ul{
+    margin-bottom:var(--space-2);
+} .grid, .table-wrap, .border-box {
+    margin-bottom:var(--space-2);
+}
+.site-header {
+    background-color: var(--color-text);
+    color: var(--color-page);
+    
+}
+/* Box-sizing example in s1*/
+.border-box{
+    width: 12rem;
+    padding: var(--space-2);
+    margin-bottom:var(--space-1);
+    border: var(--border-width) solid var(--color-border);
+    background-color: var(--color-surface);
+}
+.content-box {
+    box-sizing:content-box;
+}
+.table-wrap {
+    overflow-x:auto;
+}
+table {
+    border-collapse: collapse;
+} th, td {
+    padding: var(--space-1);
+    border-bottom: var(--color-border);
+}
+.swatch {
+    display: inline-block;
+    width: 2rem;
+    height: 2rem;
+    border: 1px solid var(--color-border);
+}
+.button-1, .btn {
+    display: inline-block;
+    padding: var(--space-1) var(--space-2);
+
+}
+.media {
+    display: grid;
+    min-height: 7rem;
+    border:var(--border-width) dashed var(--color-border);
+}
+label, legend {
+    font-weight:700;
+    color:var(--color-text);
 }
