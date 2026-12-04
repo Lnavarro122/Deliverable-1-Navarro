@@ -1,5 +1,5 @@
 # Deliverable-1-Navarro
-
+https://lnavarro122.github.io/Deliverable-1-Navarro/
 
 My intended project context and audience--
 Lake City trails is a community site for guests and visitors who want to keep up with the happenings surrounding our events. Also to reach us at the Visitor Center
