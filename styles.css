@@ -6,8 +6,9 @@
 --color-text: #313715;
 --color-muted: #5a5f3f;
 --color-border: #1d5f74;
---color-action: #7a7f5a;
---color-focus: #ffa844;
+--color-action: #656a45;
+--color-action-text:#ffffff;
+--color-focus: #b35f00;
 --color-link: #313715;
 
 --space-1: 0.5rem;
@@ -18,7 +19,7 @@
 --border-width: 2px;
 --focus-width: 3px;
 --radius: 8px;
---box-shadow: 5px 5px 5px rgb(0 0 0 / 70%);
+--box-shadow: 0px 5px 10px rgb(0 0 0 / 15%);
 
 --font-body: Verdana,Tahoma, sans-serif;
 --font-heading: Georgia, "Times New Roman", serif;
@@ -87,7 +88,7 @@ a:hover{
 }
 :focus-visible {
     outline: var(--focus-width) var(--color-focus);
-    outline-offset: var(--focus-width);;
+    outline-offset: var(--focus-width);
 }
 .container{
     max-width:var(--page-lg);
@@ -136,7 +137,30 @@ table {
 .button-1, .btn {
     display: inline-block;
     padding: var(--space-1) var(--space-2);
-
+    border:var(--border-width) solid var(--color-border);
+    font-weight:700;
+    color: var(--color-text);
+    text-decoration:none;
+    background-color: transparent;
+    border-radius: var(--radius);
+}
+.button-1{
+    background-color: var(--color-action);
+    color: var(--color-action-text);
+}
+.button-1:hover, .btn:hover {
+    box-shadow: var(--box-shadow);
+}
+.button-1:active, .btn:active{
+    transform: translateY(1px);
+}
+.button-1:disabled{
+    background-color: var(--color-page);
+    cursor:not-allowed;
+    color: var(--color-muted);
+    box-shadow:none;
+    transform:none;
+    
 }
 .media {
     display: grid;
