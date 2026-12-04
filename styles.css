@@ -23,6 +23,7 @@
 --text-s: 0.85rem;
 --text-h3: 1.25rem;
 --text-h2: clamp(1.25rem, 1.1rem + 1.8vw, 2.25rem);
+--text-h1: clamp(1.75rem, 1.4rem + 2.8vw, 3.25rem);
 --line-height: 1.5;
 
 }
@@ -34,5 +35,7 @@
 --color-action:  #1f6391;
 --color-focus:   #0e3a5c;
 background-color: var(--color-page);
-border: var(--border-width) solid v
+border: var(--border-width) solid var(--color-border);
+border-radius: var(--radius);
+padding: var(--space-2)
 }

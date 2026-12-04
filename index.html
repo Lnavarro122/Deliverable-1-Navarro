@@ -10,16 +10,16 @@
     <header class="site-header">
         <div class="container">
         <h1>Lake City Trails Design-System</h1>
-        <p>The design-system built for our community so they can have an easier time planning a trip, signing up for an event or getting in contact with the Visitors center. </p>
+        <p>The design-system built for our community so they can have an easier time planning a trip, signing up for an event or getting in contact with the Visitor center. </p>
         </div>
     </header>
 
     <main class="container">
 
-        <section class="specimen" id="sp1">
+        <section class="specimen" id="s1">
             <h2>S1 Foundation and reset</h2>
-            <p><strong>Purpose:</strong> A reset ensures that you can you can have complete control your design because it strips away default browser settings it may have. My custom properties then will be more consistent for the user. </p>
-            <h3>my applied reset rules</h3>
+            <p><strong>Purpose:</strong> A reset ensures that gives me complete control over my design because it strips away default browser settings it may have. My custom properties then will be more consistent for the user. </p>
+            <h3>My applied reset rules</h3>
             <ul>
                 <li><code>*, *::before, *::after {box-sizing: border-box; }</code></li>
                 <li><code>body, h1, h2, h3, p {margin: 0; }</code></li>
@@ -27,28 +27,28 @@
                 </ul>
                 <h3>Why I picked them</h3>
                 <ul>
-                <li><strong>Box-sizing.</strong> issue: Padding and borders make a box wider than at which they are set at. Fix: <code>border-box</code> allows me to have control over the widths that I set. </li>
+                <li><strong>Box-sizing.</strong> issue: Padding and borders make a box wider than the width I set. Fix: <code>border-box</code> allows me to have control over the widths that I set. </li>
                 <li><strong>Margins.</strong> issue: Browser settings default to margin settings that may be uneven for your page/layout. Fix: Setting the margin to 0 allows me to have control over the spacing properties I use. </li>
-                <li><strong>Fonts features. </strong> issue: Your fonts aren't defaulted when you make <code>button</code> for example and you have to retype each font out. Fix: <code>font: inherit</code> matches your font with the rest of the pages. </li>
+                <li><strong>Font features. </strong> issue: Your fonts aren't defaulted when you make <code>button</code> for example and you have to retype each font out. Fix: <code>font: inherit</code> matches your font with the rest of the page. </li>
             </ul>
             <h3>Box-sizing example.</h3>
-            <p><strong>Purpose:</strong> This is an example of why I chose <code>border-box</code> because it helps so that I can effective setting your customizing your own sizing. Both boxes are set to width : 12rem with the same padding and border. The box-sizing has a different value for both.</p>
+            <p><strong>Purpose:</strong> This is an example of why I chose <code>border-box</code> because it lets me set up my own custom sizes exactly how I want. Both boxes are set to width: 12rem with the same padding and border. The box-sizing has a different value for both.</p>
             <div class="box-examples">
-                <div class="border-box content-box">content-box: 14.25rem wide (padding and border are both included in width).</div>
+                <div class="border-box content-box">content-box: 14.25rem wide (padding and border are both added to the width).</div>
             </div>
-            <div class = "border-box">border-box: 12 rem wide (padding and border are both included in width)</div>
+            <div class = "border-box">border-box: 12rem wide (padding and border are both included in width)</div>
             <p>Sourced example: <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-sizing">MDN box-sizing CSS property</a></p>
         </section>
 
         <section class="specimen" id="s2">
             <h2>S2 Token inventory</h2>
-            <p><strong>Purpose:</strong>Purpose: List of every token I included with their name, value and role. </p>
-            <p>Custom Design tokens for Lake City Trails found on the styles page under <code>:root.</code> Storing these names into var() will load that custom property into your page.</p>
+            <p><strong>Purpose:</strong> List of every token I included with their name, value and role. </p>
+            <p>Custom Design tokens for Lake City Trails found on the styles page under <code>:root</code> Storing these names into var() will load that custom property into your page.</p>
             <div class="table-wrap">
                 <table>
                     <thead>
                         <tr><th scope="col">Token</th><th scope="col">Value</th><th scope="col">Image</th><th scope="col">Role</th></tr>
-                        </tr>
+
                     </thead>
                     <tbody>
                         <tr><td><code>--color-page</code></td><td>#ede8d0</td><td><span class="swatch" style="background: var(--color-page)"></span></td><td>Page background</td></tr>
@@ -59,21 +59,22 @@
                         <tr><td><code>--color-border</code></td><td>#7a7f5a</td><td><span class="swatch" style="background: var(--color-border)"></span></td><td>Borders</td></tr>
                         <tr><td><code>--color-action</code></td><td>#ffa844</td><td><span class="swatch" style="background: var(--color-action)"></span></td><td>Button</td></tr>
                         <tr><td><code>--color-focus</code></td><td>#313715</td><td><span class="swatch" style="background: var(--color-focus)"></span></td><td>Focus outline</td></tr>
-                        <tr><td><code>--space-1</code></td><td>0.5</td><td>-</td><td>-</td></tr>
-                        <tr><td><code>--space-2</code></td><td>1</td><td>-</td><td>-</td></tr>
-                        <tr><td><code>--space-3</code></td><td>2.2</td><td>-</td><td>-</td></tr>
-                        <tr><td><code>--measure</code></td><td>65ch</td><td>-</td><td>-</td></tr>
-                        <tr><td><code>--page-lg</code></td><td>60rem</td><td>-</td><td>-</td></tr>
-                        <tr><td><code>--border-width</code></td><td>2px</td><td>-</td><td>-</td></tr>
-                        <tr><td><code>--focus-width</code></td><td>3px</td><td>-</td><td>-</td></tr>
-                        <tr><td><code>--radius</code></td><td>8px</td><td>-</td><td>-</td></tr>
-                        <tr><td><code>--box-shadow</code></td><td>5px 5px 5px rgb(0 0 0 / 70%)</td><td>-</td><td>-</td></tr>
-                        <tr><td><code>--font-heading</code></td><td>Georgia, "Times New Roman", serif</td><td>-</td><td>-</td></tr>
-                        <tr><td><code>--font-body</code></td><td>Verdana,Tahoma, sans-serif</td><td>-</td><td>-</td></tr>
-                        <tr><td><code>--text-s</code></td><td>0.85rem</td><td>-</td><td>-</td></tr>
-                        <tr><td><code>--text-h2</code></td><td>clamp(1.25rem, 1.1rem + 1.8vw, 2.25rem)</td><td>-</td><td>-</td></tr>
-                        <tr><td><code>--text-h3</code></td><td>1.25rem</td><td>-</td><td>-</td></tr>
-                        <tr><td><code>--line-height</code></td><td>1.5</td><td>-</td><td>-</td></tr>      
+                        <tr><td><code>--space-1</code></td><td>0.5rem</td><td>-</td><td>Filling small gaps</td></tr>
+                        <tr><td><code>--space-2</code></td><td>1rem</td><td>-</td><td>Normal padding</td></tr>
+                        <tr><td><code>--space-3</code></td><td>2.2rem</td><td>-</td><td>Keeps sentences spaced out</td></tr>
+                        <tr><td><code>--measure</code></td><td>65ch</td><td>-</td><td>Measures line length</td></tr>
+                        <tr><td><code>--page-lg</code></td><td>60rem</td><td>-</td><td>Helps the screen get wide</td></tr>
+                        <tr><td><code>--border-width</code></td><td>2px</td><td>-</td><td>On borders</td></tr>
+                        <tr><td><code>--focus-width</code></td><td>3px</td><td>-</td><td>Focus outline</td></tr>
+                        <tr><td><code>--radius</code></td><td>8px</td><td>-</td><td>Round corners on boxes</td></tr>
+                        <tr><td><code>--box-shadow</code></td><td>5px 5px 5px rgb(0 0 0 / 70%)</td><td>-</td><td>Raised card</td></tr>
+                        <tr><td><code>--font-heading</code></td><td>Georgia, "Times New Roman", serif</td><td></td><td>Heading text</td></tr>
+                        <tr><td><code>--font-body</code></td><td>Verdana, Tahoma, sans-serif</td><td>-</td><td>Body text</td></tr>
+                        <tr><td><code>--text-s</code></td><td>0.85rem</td><td>-</td><td>Small sized text</td></tr>
+                        <tr><td><code>--text-h2</code></td><td>clamp(1.25rem, 1.1rem + 1.8vw, 2.25rem)</td><td>-</td><td>Heading 2</td></tr>
+                        <tr><td><code>--text-h3</code></td><td>1.25rem</td><td>-</td><td>Heading 3</td></tr>                           
+                        <tr><td><code>--text-h1</code></td><td>clamp(1.75rem, 1.4rem + 2.8vw, 3.25rem)</td><td>-</td><td>Heading 1</td></tr>
+                        <tr><td><code>--line-height</code></td><td>1.5</td><td>-</td><td>Line height</td></tr>      
 
                     </tbody>
                 </table>
@@ -82,7 +83,7 @@
         <section class="specimen" id="s3">
             <h2>S3 Typography</h2>
             <p><strong>Purpose:</strong> The typography can be seen in my working examples below. </p>
-            <h3>Trail event this coming Winter</h3>
+            <h3>Trail event this coming winter</h3>
             <p>Join a free walk on Willow Marsh Trail. Check out more of our <a href="#s5">trail events here</a>.</p>
             <ul>
                 <li>Willow Marsh</li>
@@ -96,17 +97,17 @@
             <p><a href="#s3">Text link: Winter events at Lake City Trails</a></p>
             <p>
                 <button class="button-1" type="button">Sign up</button>
-                <a class="btn" href="#s5"> View all events</a>
+                <a class="btn" href="#s5">View all events</a>
                 <button class="button-1" type= "button" disabled>Sign up closed</button>
             </p>
             </section>
 
-            <section class="specimen" id="5">
+            <section class="specimen" id="s5">
                 <h2>S5 Surfaces and content patterns </h2>
                 <p><strong>Purpose:</strong> This is an important container because it is what the user interacts with and sees. Designs in this will allow them to have a better overall experience.</p>
                 <div class="grid">
-                    <div class="card"><h3>Morning Marsh walk</h3><p><small>Bordered card Sat, Dec 5th</small></p></div>
-                    <div class="card raised"><h3>Trail cleanup</h3><p><small>Raised card Sun, Dec 6th</small></p></div>
+                    <div class="card"><h3>Morning Marsh walk</h3><p><small>Bordered card - Sat, Dec 5th</small></p></div>
+                    <div class="card raised"><h3>Trail cleanup</h3><p><small>Raised card - Sun, Dec 6th</small></p></div>
                     <div class="media" role="img" aria-label="Photo placeholder">Photo</div>
                 </div>
                 <p class="notice"><strong>Trail news:</strong> Birch Hollow Trail is closed until February 9th 2027.</p>
@@ -123,13 +124,13 @@
                         <input id="two" name="size" type="radio"> <label for="two">2 to 4</label>
                     </fieldset>
                     <p><input id="news" type="checkbox"> <label for="news">Email me my timeslot</label></p>
-                    <button class="button-1" type=""button>Sign up</button>
+                    <button class="button-1" type="button">Sign up</button>
                 </form>
             </section>
 
             <section class="specimen theme-alt" id="theme">
                 <h2>Alternate theme: Winter Trails edition</h2>
-                <p><strong>Purpose</strong> The class<code>theme-alt</code> A new screen for the user by changing new colors.</p>
+                <p><strong>Purpose:</strong> The class theme-alt gives the sceen a new look by only changing it's colors.</p>
                 <p>
                     <a href="#s4">Text link</a>
                     <button class="button-1" type="button">Sign up</button>
@@ -138,12 +139,11 @@
                 </p> 
                 <div class="card raised"><h3>Trail cleanup</h3><p><small>Raised card Sun, Dec 6th</small></p></div>
                 <p class="notice"><strong>Trail notice:</strong> Birch Hollow Trail is closed until February 9th 2027.</p>
-                <p><label for="name-2">Your name</label><br><input id="name2" type="text"></p>
-                <p><input id="news-2" type="checkbox"><label for="news-2">Email me my timeslot</label></p>
+                <p><label for="name-2">Your name</label><br><input id="name-2" type="text"></p>
+                <p><input id="news-2" type="checkbox"><label for="news-2"> Email me my timeslot</label></p>
             </section>
 
 
-        </section>
     </main>
 </body>
 </html>
