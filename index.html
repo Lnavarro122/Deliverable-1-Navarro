@@ -18,7 +18,7 @@
 
         <section class="specimen" id="s1">
             <h2>S1 Foundation and reset</h2>
-            <p><strong>Purpose:</strong> A reset ensures that gives me complete control over my design because it strips away default browser settings it may have. My custom properties then will be more consistent for the user. </p>
+            <p><strong>Purpose:</strong> A reset gives me complete control over my design because it strips away default browser settings it may have. My custom properties then will be more consistent for the user. </p>
             <h3>My applied reset rules</h3>
             <ul>
                 <li><code>*, *::before, *::after {box-sizing: border-box; }</code></li>
@@ -31,7 +31,7 @@
                 <li><strong>Margins.</strong> issue: Browser settings default to margin settings that may be uneven for your page/layout. Fix: Setting the margin to 0 allows me to have control over the spacing properties I use. </li>
                 <li><strong>Font features. </strong> issue: Your fonts aren't defaulted when you make <code>button</code> for example and you have to retype each font out. Fix: <code>font: inherit</code> matches your font with the rest of the page. </li>
             </ul>
-            <h3>Box-sizing example.</h3>
+            <h3>Box-sizing example</h3>
             <p><strong>Purpose:</strong> This is an example of why I chose <code>border-box</code> because it lets me set up my own custom sizes exactly how I want. Both boxes are set to width: 12rem with the same padding and border. The box-sizing has a different value for both.</p>
             <div class="box-examples">
                 <div class="border-box content-box">content-box: 14.25rem wide (padding and border are both added to the width).</div>
@@ -43,7 +43,7 @@
         <section class="specimen" id="s2">
             <h2>S2 Token inventory</h2>
             <p><strong>Purpose:</strong> List of every token I included with their name, value and role. </p>
-            <p>Custom Design tokens for Lake City Trails found on the styles page under <code>:root</code> Storing these names into var() will load that custom property into your page.</p>
+            <p>Custom Design tokens for Lake City Trails found on the styles page under <code>:root</code>. Storing these names into var() will load that custom property into your page.</p>
             <div class="table-wrap">
                 <table>
                     <thead>
@@ -55,10 +55,11 @@
                         <tr><td><code>--color-surface</code></td><td>#fbf9f0</td><td><span class="swatch" style="background: var(--color-surface)"></span></td><td>Cards</td></tr>
                         <tr><td><code>--color-text</code></td><td>#313715</td><td><span class="swatch" style="background: var(--color-text)"></span></td><td>Text and header</td></tr>
                         <tr><td><code>--color-muted</code></td><td>#5a5f3f</td><td><span class="swatch" style="background: var(--color-muted)"></span></td><td>Small and disabled text</td></tr>
-                        <tr><td><code>--color-link</code></td><td>#1d5f74</td><td><span class="swatch" style="background: var(--color-link)"></span></td><td>Links</td></tr>
-                        <tr><td><code>--color-border</code></td><td>#7a7f5a</td><td><span class="swatch" style="background: var(--color-border)"></span></td><td>Borders</td></tr>
-                        <tr><td><code>--color-action</code></td><td>#ffa844</td><td><span class="swatch" style="background: var(--color-action)"></span></td><td>Button</td></tr>
-                        <tr><td><code>--color-focus</code></td><td>#313715</td><td><span class="swatch" style="background: var(--color-focus)"></span></td><td>Focus outline</td></tr>
+                        <tr><td><code>--color-link</code></td><td>#313715</td><td><span class="swatch" style="background: var(--color-link)"></span></td><td>Links</td></tr>
+                        <tr><td><code>--color-border</code></td><td>#1d5f74</td><td><span class="swatch" style="background: var(--color-border)"></span></td><td>Borders</td></tr>
+                        <tr><td><code>--color-action</code></td><td>#656a45</td><td><span class="swatch" style="background: var(--color-action)"></span></td><td>Button</td></tr>
+                        <tr><td><code>--color-action-text</code></td><td>#ffffff</td><td><span class="swatch" style="background: var(--color-action-text)"></span></td><td>Button text</td></tr>
+                        <tr><td><code>--color-focus</code></td><td>#b35f00</td><td><span class="swatch" style="background: var(--color-focus)"></span></td><td>Focus outline</td></tr>
                         <tr><td><code>--space-1</code></td><td>0.5rem</td><td>-</td><td>Filling small gaps</td></tr>
                         <tr><td><code>--space-2</code></td><td>1rem</td><td>-</td><td>Normal padding</td></tr>
                         <tr><td><code>--space-3</code></td><td>2.2rem</td><td>-</td><td>Keeps sentences spaced out</td></tr>
@@ -67,7 +68,7 @@
                         <tr><td><code>--border-width</code></td><td>2px</td><td>-</td><td>On borders</td></tr>
                         <tr><td><code>--focus-width</code></td><td>3px</td><td>-</td><td>Focus outline</td></tr>
                         <tr><td><code>--radius</code></td><td>8px</td><td>-</td><td>Round corners on boxes</td></tr>
-                        <tr><td><code>--box-shadow</code></td><td>5px 5px 5px rgb(0 0 0 / 70%)</td><td>-</td><td>Raised card</td></tr>
+                        <tr><td><code>--box-shadow</code></td><td>0px 5px 10px rgb(0 0 0 / 15%)</td><td>-</td><td>Raised card</td></tr>
                         <tr><td><code>--font-heading</code></td><td>Georgia, "Times New Roman", serif</td><td></td><td>Heading text</td></tr>
                         <tr><td><code>--font-body</code></td><td>Verdana, Tahoma, sans-serif</td><td>-</td><td>Body text</td></tr>
                         <tr><td><code>--text-s</code></td><td>0.85rem</td><td>-</td><td>Small sized text</td></tr>
@@ -130,7 +131,7 @@
 
             <section class="specimen theme-alt" id="theme">
                 <h2>Alternate theme: Winter Trails edition</h2>
-                <p><strong>Purpose:</strong> The class theme-alt gives the sceen a new look by only changing it's colors.</p>
+                <p><strong>Purpose:</strong> The class theme-alt gives the screen a new look by only changing its colors.</p>
                 <p>
                     <a href="#s4">Text link</a>
                     <button class="button-1" type="button">Sign up</button>

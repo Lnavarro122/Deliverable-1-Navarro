@@ -87,12 +87,12 @@ a:hover{
     text-decoration-thickness: var(--focus-width);
 }
 :focus-visible {
-    outline: var(--focus-width) var(--color-focus);
+    outline: var(--focus-width) solid var(--color-focus);
     outline-offset: var(--focus-width);
 }
 .container{
     max-width:var(--page-lg);
-    margin: 0;
+    margin: 0 auto;
     padding: var(--space-2);
 }
 .specimen{
@@ -100,7 +100,7 @@ a:hover{
 
 }h2, h3, p, ul{
     margin-bottom:var(--space-2);
-} .grid, .table-wrap, .border-box {
+} .grid, .table-wrap, .border-box, .card {
     margin-bottom:var(--space-2);
 }
 .site-header {
@@ -126,7 +126,7 @@ table {
     border-collapse: collapse;
 } th, td {
     padding: var(--space-1);
-    border-bottom: var(--color-border);
+    border-bottom: 1px solid var(--color-border);
 }
 .swatch {
     display: inline-block;
@@ -160,7 +160,23 @@ table {
     color: var(--color-muted);
     box-shadow:none;
     transform:none;
-    
+    border-style: dashed;
+}
+.notice{
+    padding:var(--space-2);
+    background-color: var(--color-surface);
+    border-left:6px solid var(--color-action);
+}
+.card{
+    background-color:var(--color-surface);
+    border: var(--border-width) solid var(--color-border);
+    padding:var(--space-2);
+    border-radius: var(--radius);
+
+}
+.raised {
+    box-shadow: var(--box-shadow);
+    border-color: transparent;
 }
 .media {
     display: grid;
@@ -170,4 +186,9 @@ table {
 label, legend {
     font-weight:700;
     color:var(--color-text);
+}
+.grid {
+    display:grid;
+    gap: var(--space-2);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
 }
