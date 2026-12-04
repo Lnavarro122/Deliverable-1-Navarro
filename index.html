@@ -4,25 +4,57 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lake City Trails Design-System Specimen</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <header class="container">
+    <header class="site-header">
+        <div class="container">
         <h1>Lake City Trails Design-System</h1>
         <p>The design-system built for our community so they can have an easier time planning a trip, signing up for an event or getting in contact with the Visitors center. </p>
+        </div>
     </header>
 
     <main class="container">
 
-        <section class="specimen" id="s1">
+        <section class="specimen" id="sp1">
             <h2>S1 Foundation and reset</h2>
-            <p>The Css uses a compact selective reset</p>
+            <p><strong>Purpose:</strong> A reset ensures that you can you can have complete control your design because it strips away default browser settings it may have. My custom properties then will be more consistent for the user. </p>
+            <h3>my applied reset rules</h3>
             <ul>
-                <li>It can be hard to make border and padding all match.<code>Box-sizing: border-box</code> ensures that they will match at the width I chose.</li>
-                <li>default margins leave browsers with uneven margins. Adding 0 to margins ensures that I can have it so I can add in my own space variables. </li>
-                <li>form controls uses a different choice font thats smaller. Adding <code>font: inherit</code>gives me more control to match the rest of the text.</li>
+                <li><code>*, *::before, *::after {box-sizing: border-box; }</code></li>
+                <li><code>body, h1, h2, h3, p {margin: 0; }</code></li>
+                <li><code>input, button, select {font: inherit; }</code></li>
+                </ul>
+                <h3>Why I picked them</h3>
+                <ul>
+                <li><strong>Box-sizing.</strong> issue: Padding and borders make a box wider than at which they are set at. Fix: <code>border-box</code> allows me to have control over the widths that I set. </li>
+                <li><strong>Margins.</strong> issue: Browser settings default to margin settings that may be uneven for your page/layout. Fix: Setting the margin to 0 allows me to have control over the spacing properties I use. </li>
+                <li><strong>Fonts features. </strong> issue: Your fonts aren't defaulted when you make <code>button</code> for example and you have to retype each font out. Fix: <code>font: inherit</code> matches your font with the rest of the pages. </li>
             </ul>
-            <p><code>box-sizing: border-box</code> example:</p> Both of the boxes are both set to 12rem with the same padding and border:</p>
-            <div class = 
+            <h3>Box-sizing example.</h3>
+            <p><strong>Purpose:</strong> This is an example of why I chose <code>border-box</code> because it helps so that I can effective setting your customizing your own sizing. Both boxes are set to width : 12rem with the same padding and border. The box-sizing has a different value for both.</p>
+            <div class="box-examples">
+                <div class="border-box content-box">content-box: 14.25rem wide (padding and border are both included in width).</div>
+            </div>
+            <div class = "border-box">border-box: 12 rem wide (padding and border are both included in width)</div>
+            <p>Sourced example: <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-sizing">MDN box-sizing CSS property</a></p>
+        </section>
+
+        <section class="specimen" id="s2">
+            <h2>S2 Token inventory</h2>
+            <p><strong>Purpose:</strong>Purpose: List of every token I included with their name, value and role. </p>
+            <p>Custom Design tokens for Lake City Trails found on the styles page under <code>:root.</code> Storing these names into var() will load that custom property into your page.</p>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th scope="col">Token</th><th scope="col">Value</th><th scope="col">Image</th><th scope="col">Role</th></tr>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><code></code></td></tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
     </main>
 </body>
